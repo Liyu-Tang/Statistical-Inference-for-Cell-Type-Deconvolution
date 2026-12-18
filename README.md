@@ -22,7 +22,7 @@ The long-term motivation is to explore the potential of computational deconvolut
 - Ridge regression and regularization.
 - Bootstrap-based uncertainty estimation.
 - Bayesian inference and Markov Chain Monte Carlo (MCMC).
-- Comparative analysis of estimation accuracy, robustness, and detection limits.
+- Comparative analysis of estimation accuracy.
 
 ## Research Objective
 
